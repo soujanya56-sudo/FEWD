@@ -1,0 +1,56 @@
+body,h1,p,li,ul,h2{
+    padding:0;
+    margin:0;
+}
+body{
+    font-family:arial,sans-serif;
+    line-height: 1.6;
+}
+header{
+    background-color:rgb(15, 15, 16);
+    color:blanchedalmond;
+    text-align: center;
+    padding:1rem;
+}
+main{
+    padding:1rem;
+    color:aquamarine;
+    h4{
+        text-align: center;
+    }
+    }
+
+footer{
+    background-color:rgb(15, 15, 15);
+    color:blanchedalmond;
+    text-align: center;
+    padding:1rem 0;
+} 
+.signIn-form   .signUp-form{
+    margin:0 auto;
+    max-width:300px;
+    
+}
+label{
+    display:block;
+    margin-bottom:5px; 
+}
+input{
+    width:10%;
+    padding:8px;
+    margin-bottom:1px; 
+    border:1px solid black;
+    border-radius:3px;
+
+}
+button{
+    display:flex;
+    padding:8px 20px;
+    background-color: chartreuse;
+    color:coral;
+    border-radius: 3px;
+    cursor:pointer;
+}
+button:hover{
+    background-color: darkblue;
+}

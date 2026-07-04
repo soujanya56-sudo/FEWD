@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS animation demo</title>
+    <style>
+        body{
+            display:flex;
+            font-family:arial,sans-serif;
+            margin:5vh;
+            padding:10%;
+            overflow:hidden;
+            background-color: aquamarine;
+        }
+        .scrollable-text{
+            position:absolute;
+            white-space:nowrap;
+            animation:scrollText 100s linear infinite;
+
+        }
+        .blinking-text{
+            animation:blinkText 20s alternate infinite;
+        }
+        @keyframes scrollText {
+            0%{
+                transform: translateX(100%);
+            }
+            100%{
+                transform: translateX(-100%);
+            }
+        }
+        @keyframes blinkText{
+            0%,100%{
+                opacity: 1;
+            }
+            50%{
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scrollable-text">
+        this is the scrollable text that scrolls from left to right
+    </div>
+    <div class="blinking-text">
+        <p>this is the blinking text that blinks at regular interval</p>
+        <p>Show results at diff line</p>
+    </div>
+</body>
+</html>
